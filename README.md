@@ -1,4 +1,4 @@
-﻿Movie Search App 🎬
+﻿Movie Search App 
 
 A web application developed using Node.js and MongoDB that allows users to manage a collection of movies. The application provides basic functionality to add, search and delete movie entries.
 
