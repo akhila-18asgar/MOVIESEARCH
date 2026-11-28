@@ -46,12 +46,6 @@ Installation
 
 6. Open the application in your browser using the local address specified by the server.
 
-Future Improvements
-
-- Add movie details such as genre, release year and ratings.
-- Improve the search experience with filtering options.
-- Enhance the user interface and overall user experience.
-
 Author
 
 Akhila M A
